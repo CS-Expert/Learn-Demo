@@ -5,6 +5,8 @@
 
 body{
     background-image: url("background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 .body{
      background: linear-gradient(135deg, #fd00b5f9, #1e293d61, #1e293dce);
