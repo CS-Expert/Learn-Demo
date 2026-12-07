@@ -4,23 +4,36 @@
 }
 
 body{
+    background: #ff0000;
+}
+.body{
+    background: linear-gradient(135deg, #340555, #330125c9, #110047e9);
+    /* width: 100vw; */
+    height: 100vh;
+    color: rgb(9, 248, 1);
+}
+header{
+    background-color: rgb(23, 0, 41);
+    padding: 20px;
+    margin: 0px 0px 5px 0px;
+    margin-bottom: 50px;
+} 
+
+section{
+    
+    margin: 20px;
+    padding: 40px;
     background-image: url("background.png");
     background-repeat: no-repeat;
     background-size: cover;
-}
-.body{
-     background: linear-gradient(135deg, #fd00b5f9, #1e293d61, #1e293dce);
-    width: 100vw;
-    height: 100vh;
-    color: #ffffff;
-}
-header{
-    background-color: rgb(51, 0, 90);
-    padding: 20px;
-    margin: 5px;
-    margin-bottom: 50px;
+    width: 50%;
+    height: 400px;
 }
 
 h1{
     color: cyan;
+}
+
+h2{
+    color: chocolate;
 }
